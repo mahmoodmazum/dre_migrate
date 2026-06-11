@@ -1,0 +1,26 @@
+# ========================
+# Uploads
+# ========================
+uploads/
+**/uploads/
+
+# ========================
+# Vendor
+# ========================
+vendor/
+**/vendor/
+portal/vendor/
+DRE/vendor/
+
+# ========================
+# Sensitive Config Files
+# ========================
+config.php
+db.php
+**/config.php
+**/db.php
+
+# ========================
+# Line Ending Fix
+# ========================
+* text=auto eol=lf
